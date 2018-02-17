@@ -109,6 +109,12 @@ The designs are all responsive
 ![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2Img/img17.png)
 <br>
 
+![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2Img/img18.png)
+<br>
+
+![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2Img/img19.png)
+<br>
+
 <p>
 <b>Step by Step Explanation:</b>
 <br>
@@ -116,76 +122,57 @@ The designs are all responsive
 I started out by creating the boxes and the button for the tic-tac-toe boards with 9 divs using css for the background color and designing the button, and then a combination for bootstrap and flexbox to position and create a responsive web design.
 <p>
 
-![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2Img/img18.png)
+![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2Img/img20.png)
+
 <br>
 <p>
 <b>Step 2:</b>
 After setting up the html I went to the javascript. I used angularJS to do the rest of the project. I started in angular with a playerTurn as a Boolean value, display which was an array of 9 empty boxes and is later put into the boxes I created to display the X’s and O’s. Communicate is a string used to communicate with the players and gameover is another Boolean value used to determine when the game is over.
 <p>
 
-![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2Img/img19.png)
+![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2Img/img21.png)
 <br>
 <p>
 <b>Step 3:</b>
 I then put everything into a big if statement that determined if the game is over, then if it was not then there was an if statement that checks the box index that was clicked and if it contains nothing then it will update the box with the correct x or o and the players turn, and communicates with the users. Otherwise it will tell the user that the box is already taken.
 <p>
 
-![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2Img/img20.png)
-
+![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2Img/img22.png)
 <br>
 <p>
 <b>Step 4:</b>
 Afterwards the board will be checked to see if anyone has won yet by iterating through the array and checking for win conditions
 <p>
 
-![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2Img/img21.png)
+![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2Img/img23.png)
 <br>
 <p>
 <b>Step 5:</b>
 If it was determined that there is a winner it will then check if the winner was X or O and prompt the users accordingly
 <p>
 
-![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2Img/img22.png)
+![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2Img/img24.png)
 <br>
 <p>
 <b>Step 6:</b>
 Afterwards it checks if all the game spots are fill and if there was no winner it is a Cat game
 <p>
-
-![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2Img/img23.png)
+![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2Img/img25.png)
 <br>
 <p>
 <b>Step 7:</b>
 Then the reset function was made for the button and all it had to do was reinitialize the first 4 values to start a new game 
 <p>
 
-![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2Img/img24.png)
+![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2Img/img26.png)
 <br>
 <p>
 <b>Step 8:</b>
 The ng-app function was put into the html tag and I used a big container for the controller. All the functions were called using ng-click, and everything was displayed in the divs using {{}}.
-<p>
-
-![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2Img/img25.png)
-<br>
-<p>
-<b></b>
-
-<p>
-
-![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2Img/img26.png)
-<br>
-<p>
-<b></b>
-
-<p>
+</p>
 
 ![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2Img/img27.png)
 <br>
-<p>
-<b></b>
-
-<p>
 
 ![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2Img/img28.png)
 <br>
