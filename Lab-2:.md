@@ -153,10 +153,12 @@ If it was determined that there is a winner it will then check if the winner was
 
 ![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2Img/img24.png)
 <br>
+
 <p>
 <b>Step 6:</b>
 Afterwards it checks if all the game spots are fill and if there was no winner it is a Cat game
 <p>
+
 ![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2Img/img25.png)
 <br>
 <p>
