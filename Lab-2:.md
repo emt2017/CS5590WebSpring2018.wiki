@@ -18,3 +18,13 @@
 <br>
 ![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2Img/img3.png)
 <br>
+![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2Img/img3.png)
+<br>
+![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2Img/img3.png)
+<br>
+![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2Img/img3.png)
+<br>
+![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2Img/img3.png)
+<br>
+![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2Img/img3.png)
+<br>
