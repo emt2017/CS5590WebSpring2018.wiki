@@ -44,6 +44,7 @@ You can also search by source which happens to have the same first panel:
 <br>
 <p>
 <b>Step by Step Explanation:</b>
+<br>
 <b>Step 1:</b>
 I started with the HTML, which turned out to be very basic. The code just sets up the input bars, two radio buttons, the links to register and login page, and the div for the panels to go. I decided to use bootstrap to help create the UI design. Then I added on additional CSS for the button and the borders for my div panels. 
 </p>
