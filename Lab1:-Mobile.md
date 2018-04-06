@@ -82,7 +82,7 @@ The recover button does not actually do anything because it was said in class th
 
 ***
 
-<b>Step by Step Explanation:</b> I will only post the java code here because the xml is self-explanatory, and it demonstrated through the pictures.
+<b>Step by Step Explanation:</b> I will only post the java code here because the xml is self-explanatory, and it is demonstrated through the pictures.
 
 <b>Step 1: MainActivity.java: </b>Throughout the report the code circled in green is related to the google button, everything in cyan is related to the twitter button, and plain code is I wrote. The twitter code sets up the login button for twitter when the activity is created and when the twitter button is pressed it executes the code inside of it. The google code sets up a listener that authenticates accounts in my firebase.
 
