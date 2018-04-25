@@ -1,5 +1,5 @@
 # MOBILE LAB 2
-[Link to Source Code:](https://github.com/emt2017/CS5590WebSpring2018/tree/master/Lab1Mobile)
+[Link to Source Code:](https://github.com/emt2017/CS5590WebSpring2018/tree/master/Lab2Mobile)
 ## Part 1:
 
 <p>
