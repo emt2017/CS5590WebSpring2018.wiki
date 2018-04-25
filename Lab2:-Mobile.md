@@ -39,3 +39,54 @@ When the start count button is pressed and the phone is shaken then the step cou
 
 ![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2MobilePics/5.png)
 <br>
+
+***
+
+
+## Part 2:
+
+<p>
+<b>Defining Problem:</b> Create an android app that can recognize a face and tell the user if the eyes are open and if the face is smiling. Make “interesting” views.
+
+<b>End Outputs: </b>This is the main page, that lets the user go to picture face recognition, or track faces with video recognition.
+</p>
+
+![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2MobilePics/6.png)
+<br>
+
+***
+
+<p>
+When photo demo is clicked the user is taken to this page. I could not get a volunteer to test run this on their phone, so I’m not sure if it works correctly, but I believe it does. The home button works correclty and so does the photo demo button activating the activity. I believe the face dection works, but I am not sure if the text view works. Again because I could not find someone willing to test it. 
+</p>
+
+![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2MobilePics/7.png)
+<br>
+
+***
+
+When the Face tracker button is pressed the user is taken to a page like this where it tracks faces using the video camera on the phone, and displays if the face is happy and which eyes are open and closed. This is an example of a happy face with almost closed eyes using the app.
+
+![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2MobilePics/8.png)
+<br>
+
+***
+
+This is the app tracking a face that is not smiling, with the eyes open. The screen shots were taken on the volunteers phone.
+
+![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2MobilePics/9.png)
+<br>
+
+***
+
+<b>Step by Step Explanation:</b> I will only post the java code here because the xml is self-explanatory, and it is demonstrated through the pictures. I will only explain the code I changed since there are nine java file, which were modified from the google face detection api.
+
+<b>Step 1: The mainActivity code just has buttons and listeners. When the buttons are clicked a new intent is created and it starts the corresponding activitys “photoDemo” and “FaceTrack”. 
+
+![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2MobilePics/10.png)
+<br>
+
+<b>Step 2:</b> In the photoDemo I used this code to determine if the smile, and eye opening probability was high enough to say the face had the eyes open and if they were smiling. The yes or no would then be displayed to the textView. Smile gets the smiling probability, leftOpen and rightOpen get the open eye probability for the corresponding eyes. If both eyes are open then the eyes are determined to be open.
+
+![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2MobilePics/11.png)
+<br>
