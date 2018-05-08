@@ -1,92 +1,61 @@
-# MOBILE LAB 2
-[Link to Source Code:](https://github.com/emt2017/CS5590WebSpring2018/tree/master/Lab2Mobile)
+# MOBILE LAB 3
+[Link to Source Code:](https://github.com/emt2017/CS5590WebSpring2018/tree/master/MobileLab3)
 ## Part 1:
+The project description was changed after I had already finished the project, so this was created based on the original project description. A screen shot of the original project description can be found at the end of the report. 
+<br>
+
+This project was done individually.
 
 <p>
-<b>Defining Problem:</b> Create an android app that starts counting the number of steps the user takes after pressing the start button using the accelerometer on the android phone. When the user presses the stop button the app should stop counting the steps.
+<b>Defining Problem:</b> Create an android app that incorporates speech to text, text to speech, and SQLite. The app should have options for android programming, deep learning, python, and web. The app should allow the user to edit the definition of these four subjects by speech to text. The user should also be able to listen to the definition of the with text to speech, and everything should be stored using SQLite.
 
-<b>End Outputs: </b>This is how the app starts out
+<b>End Outputs: </b>Here is a video of the output of the app. All of the information displayed on the application is saved in the SQLite database.
+
+**Project Video:** https://www.youtube.com/watch?v=_HDpsWy7f54&feature=youtu.be 
 </p>
 
-![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2MobilePics/1.png)
+***
+
+<b>Step by Step Explanation:</b> I will only post the java code here because the xml is self-explanatory, and it is demonstrated through the pictures. I used the previous code from ICP 5 and ICP 6 to start the project.
+
+<b>Step 1: </b> Since the previous description said to only have the four-options android programming, deep learning, python, and web I went ahead and saved them in the database and made it impossible for the user to add or delete items in the database. This feature can be re-added into the code by uncommenting the correct code.
+
+![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/mobilelab3img/1.png)
+<br>
+
+Uncomment to re-add add button.
+
+![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/mobilelab3img/2.png)
+<br>
+
+<b>Step 2: </b> Then I created the functions for the edit button and the done button. When the done button is pressed it will finish the activity and go back to the main screen. When the edit button is pressed it will start the speech to text function and then take the input of the speech to text from the SQLite database and set the onscreen definition to the definition for the specific subject.
+
+![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/mobilelab3img/3.png)
+<br>
+
+![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/mobilelab3img/4.png)
+
+<b>Step 3: </b> This is the function called when the edit button is pressed to start the google speech to text activity.
+
+![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/mobilelab3img/5.png)
+<br>
+
+<b>Step 4: </b>This code is activated after the speech to text intent is finished listening to the user and it saves the spoken definition to the SQLite database.
+
+![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/mobilelab3img/6.png)
+<br>
+
+<b>Step 5: </b>This code will use the cursor to iterate through the SQLite database created earlier to display the four subjects. When one of the items are clicked then the user will be sent to the new activity that was covered in the previous three steps.
+
+![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/mobilelab3img/7.png)
+<br>
+
+![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/mobilelab3img/8.png)
 <br>
 
 ***
 
-<p>
-When the start count button is pressed and the phone is shaken then the step count is increased. When the stop count button is pressed then the steps stop being counted and the step count stays the same.
-</p>
+# ORIGINAL ASSIGNMENT 
 
-![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2MobilePics/2.png)
-<br>
-
-***
-
-<b>Step by Step Explanation:</b> I will only post the java code here because the xml is self-explanatory, and it is demonstrated through the pictures.
-
-<b>Step 1: The comments clearly explain what the code does already. The sensor used to detect the step count is the accelerometer in the phone.
-
-![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2MobilePics/3.png)
-<br>
-
-<b>Step 2: googlehomepage.java:</b> These two listeners listen for the start button and stop button to be clicked if the start button is clicked it reinitializes the number of steps and listens for the sensor and when detected increases the number of steps displayed on the textview. When the stop button is pressed it stops listening to the sensor. 
-<b>HomePage.java:</b> The homepage is its separate page with separate logout function for the app specific for people who used the manual sign up for their sign in. And I will not post it because it’s an exact copy of the googlehomepage, but without the google logout information.
-
-![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2MobilePics/4.png)
-<br>
-
-<b>Step 3: If the accelerometer is sensed then update the accelerometer. When step is called then it increased the step count and displays it onto the screen when stepListener is detected. The remaining Java files were unchanged, so I will not explain them.
-
-![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2MobilePics/5.png)
-<br>
-
-***
-
-
-## Part 2:
-
-<p>
-<b>Defining Problem:</b> Create an android app that can recognize a face and tell the user if the eyes are open and if the face is smiling. Make “interesting” views.
-
-<b>End Outputs: </b>This is the main page, that lets the user go to picture face recognition, or track faces with video recognition.
-</p>
-
-![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2MobilePics/6.png)
-<br>
-
-***
-
-<p>
-When photo demo is clicked the user is taken to this page. I could not get a volunteer to test run this on their phone, so I’m not sure if it works correctly, but I believe it does. The home button works correclty and so does the photo demo button activating the activity. I believe the face dection works, but I am not sure if the text view works. Again because I could not find someone willing to test it. 
-</p>
-
-![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2MobilePics/7.png)
-<br>
-
-***
-
-When the Face tracker button is pressed the user is taken to a page like this where it tracks faces using the video camera on the phone, and displays if the face is happy and which eyes are open and closed. This is an example of a happy face with almost closed eyes using the app.
-
-![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2MobilePics/8.png)
-<br>
-
-***
-
-This is the app tracking a face that is not smiling, with the eyes open. The screen shots were taken on the volunteers phone.
-
-![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2MobilePics/9.png)
-<br>
-
-***
-
-<b>Step by Step Explanation:</b> I will only post the java code here because the xml is self-explanatory, and it is demonstrated through the pictures. I will only explain the code I changed since there are nine java file, which were modified from the google face detection api.
-
-<b>Step 1: The mainActivity code just has buttons and listeners. When the buttons are clicked a new intent is created and it starts the corresponding activitys “photoDemo” and “FaceTrack”. 
-
-![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2MobilePics/10.png)
-<br>
-
-<b>Step 2:</b> In the photoDemo I used this code to determine if the smile, and eye opening probability was high enough to say the face had the eyes open and if they were smiling. The yes or no would then be displayed to the textView. Smile gets the smiling probability, leftOpen and rightOpen get the open eye probability for the corresponding eyes. If both eyes are open then the eyes are determined to be open.
-
-![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/Lab2MobilePics/11.png)
+![](https://github.com/emt2017/CS5590WebSpring2018/blob/master/mobilelab3img/9.png)
 <br>
